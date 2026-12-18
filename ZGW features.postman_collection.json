@@ -28346,8 +28346,8 @@
                       "script": {
                         "type": "text/javascript",
                         "exec": [
-                          "pm.test(\"Ongeldige expand geeft 400\", function () {\r",
-                          "    pm.response.to.have.status(400);\r",
+                          "pm.test(\"Ongeldige expand geeft 404\", function () {\r",
+                          "    pm.response.to.have.status(404);\r",
                           "});"
                         ],
                         "packages": {},
